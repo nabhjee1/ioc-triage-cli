@@ -5,7 +5,8 @@ A modular Python phishing IOC triage tool with VirusTotal & AbuseIPDB enrichment
 ## Live Demo
 - **Public Demo (fixture-backed, no API keys required):** `https://nabhjee1-ioc-triage-demo.streamlit.app/`
 
-![Streamlit app](streamlit_app.png)
+![Streamlit app](screenshots/streamlit_app.png)
+![Streamlit app](screenshots/streamlit_app_2.png)
 
 ## Architecture
 - `ioc_triage/parser.py` — Extracts, deduplicates, and classifies IPs, domains, URLs, and MD5/SHA-256 hashes.
