@@ -1,0 +1,7 @@
+@'
+# Sample phishing triage batch
+185.220.101.4
+185[.]220[.]101[.]4
+hxxp://phish[.]example[.]com/login
+d41d8cd98f00b204e9800998ecf8427e
+'@ | Set-Content -Path .\sample_iocs.txt -Encoding utf8
