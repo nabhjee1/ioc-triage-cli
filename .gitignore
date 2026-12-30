@@ -4,6 +4,7 @@ __pycache__/
 *.pyc
 .cache.json
 triage_report.md
+ioc_triage_private_runbook_local_only.md
 
 .venv/
 .agents/
